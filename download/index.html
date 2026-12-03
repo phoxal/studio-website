@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11181b">
+  <meta name="description" content="Get the Phoxal Studio V1 Alpha for Apple silicon macOS.">
+  <link rel="canonical" href="https://studio.phoxal.com/download/">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="downloads.js" defer></script>
+  <title>Download Phoxal Studio</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../" aria-label="Phoxal Studio home">
+        <img src="../assets/phoxal-wordmark.png" width="480" height="160" alt="">
+        <span>Studio</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../#workflow">Workflow</a>
+        <a href="./" aria-current="page">Downloads</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap download" tabindex="-1">
+    <section class="hero" aria-labelledby="download-title">
+      <p class="status">V1 Alpha</p>
+      <h1 id="download-title">Download Phoxal Studio</h1>
+      <p class="summary">Start designing and testing robots with the desktop app. The macOS bundle includes the Studio command-line tools.</p>
+    </section>
+
+    <section class="platform" aria-labelledby="platform-title">
+      <h2 id="platform-title">macOS</h2>
+      <p class="platform-detail">Apple silicon · ARM64</p>
+      <p id="release-status" role="status" hidden></p>
+      <div id="release" hidden>
+        <dl>
+          <div><dt>Version</dt><dd id="version"></dd></div>
+          <div><dt>Published</dt><dd id="published"></dd></div>
+          <div><dt>Download size</dt><dd id="size"></dd></div>
+        </dl>
+        <div class="actions">
+          <a id="download" class="button primary">Download Studio</a>
+          <a id="release-notes" class="button secondary">Release notes</a>
+        </div>
+        <p class="install">Unzip the archive and move <strong>Phoxal.app</strong> into Applications. See the release notes for system requirements and installation details.</p>
+        <details id="integrity" hidden>
+          <summary>SHA-256 checksum</summary>
+          <code id="digest"></code>
+        </details>
+      </div>
+      <noscript><p>Browse GitHub Releases for published builds.</p></noscript>
+    </section>
+
+    <div class="download-notes">
+      <p>Alpha releases are for exploration and feedback. Keep a copy of your projects before opening them in a newer version.</p>
+      <a href="https://github.com/phoxal/studio/releases">All releases on GitHub</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Phoxal Studio</span>
+      <nav aria-label="Project links">
+        <a href="https://phoxal.com/">Phoxal</a>
+        <a href="https://github.com/phoxal/studio">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
