@@ -35,9 +35,10 @@
 
     <section class="platform" aria-labelledby="platform-title">
       <h2 id="platform-title">macOS</h2>
-      <p class="platform-detail">Apple silicon · ARM64</p>
+      <p class="platform-detail">Apple silicon · macOS 15 or later</p>
       <p id="release-status" role="status" hidden></p>
       <div id="release" hidden>
+        <p class="install" id="alpha-install" hidden>For this alpha, macOS may ask you to approve Phoxal individually in Privacy &amp; Security. <a href="https://support.apple.com/en-us/102445">First-launch instructions</a>.</p>
         <dl>
           <div><dt>Version</dt><dd id="version"></dd></div>
           <div><dt>Published</dt><dd id="published"></dd></div>
@@ -47,7 +48,7 @@
           <a id="download" class="button primary">Download Studio</a>
           <a id="release-notes" class="button secondary">Release notes</a>
         </div>
-        <p class="install">Unzip the archive and move <strong>Phoxal.app</strong> into Applications. See the release notes for system requirements and installation details.</p>
+        <p class="install">Verify the SHA-256 checksum, unzip the archive and move <strong>Phoxal.app</strong> into Applications.</p>
         <details id="integrity" hidden>
           <summary>SHA-256 checksum</summary>
           <code id="digest"></code>

@@ -25,6 +25,7 @@ async function showRelease() {
   }).format(sizeInMegabytes);
   document.getElementById("download").href = release.asset.url;
   document.getElementById("release-notes").href = release.url;
+  document.getElementById("alpha-install").hidden = !release.tag.includes("-alpha.");
   if (release.asset.sha256) {
     document.getElementById("digest").textContent = release.asset.sha256;
     document.getElementById("integrity").hidden = false;
