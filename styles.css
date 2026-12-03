@@ -29,6 +29,7 @@ body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
 main { flex: 1; }
 [hidden] { display: none !important; }
 h1, h2, h3, p { margin: 0; }
+figure { margin: 0; }
 h1, h2, h3 { line-height: 1.18; }
 h2 { font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -.025em; }
 a { color: var(--accent); text-underline-offset: .2em; }
@@ -92,6 +93,18 @@ h1 { max-width: 22ch; font-size: clamp(2.125rem, 5vw, 4rem); letter-spacing: -.0
 .primary:hover { color: var(--background); background: #9cece4; }
 .secondary { color: var(--text); border-color: var(--border); }
 .secondary:hover { background: var(--raised); }
+.hero-shot { margin-bottom: clamp(2rem, 5vw, 3.75rem); }
+.hero-shot a:has(img), .gallery a:has(img) { display: block; border-radius: .5rem; }
+.hero-shot img, .gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: .5rem;
+}
+figcaption { margin-top: .65rem; color: var(--muted); font-size: .9rem; }
+.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+.gallery figure:last-child { grid-column: 1 / -1; }
 .section { border-top: 1px solid var(--rule); padding-block: clamp(2rem, 5vw, 3.75rem); }
 .workflow h2 { margin-bottom: 1.5rem; }
 .step { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 2fr); gap: .5rem 1.5rem; padding-block: 1rem; }
@@ -101,6 +114,20 @@ h1 { max-width: 22ch; font-size: clamp(2.125rem, 5vw, 4rem); letter-spacing: -.0
 .alpha p { margin-block: .75rem 1.25rem; }
 .site-footer { border-top: 1px solid var(--rule); margin-top: 1rem; }
 .footer-inner { min-height: 4.5rem; color: var(--muted); font-size: .9rem; }
+
+@media (min-width: 64rem) {
+  .intro {
+    display: grid;
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: clamp(2rem, 4vw, 3.25rem);
+    padding-block: 4.25rem 3.75rem;
+  }
+  .intro .hero { padding: 0; }
+  .intro h1 { font-size: clamp(2.5rem, 3.7vw, 3.65rem); }
+  .intro .summary { font-size: 1.05rem; }
+  .intro .hero-shot { margin: 0; }
+}
 
 .download { max-width: 53rem; }
 .download h1 { max-width: none; }
@@ -114,10 +141,11 @@ dd { margin: 0; }
 details summary { width: fit-content; color: var(--accent); cursor: pointer; min-height: 2rem; }
 details code { overflow-wrap: anywhere; }
 .download-notes { margin-block: 1.25rem 3rem; }
-.download-notes a { display: inline-block; margin-top: .6rem; }
+.download-links { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin-top: .6rem; }
 
 @media (max-width: 38rem) {
   .step { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
+  .gallery { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 24rem) {
   .header-inner { padding-block: .4rem; }

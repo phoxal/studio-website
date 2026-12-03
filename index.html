@@ -20,23 +20,30 @@
       </a>
       <nav aria-label="Main navigation">
         <a href="#workflow">Workflow</a>
+        <a href="https://github.com/phoxal/examples">Examples</a>
         <a href="download/">Downloads</a>
       </nav>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero wrap" aria-labelledby="headline">
-      <p class="status">V1 Alpha</p>
-      <h1 id="headline">Build better robots, before building them physically.</h1>
-      <p class="summary">Design, develop, simulate and test robots in one engineering environment. Find problems early and bring your application logic from simulation to physical hardware.</p>
-      <div class="actions">
-        <a class="button primary" href="download/">Download Studio</a>
-        <a class="button secondary" href="https://github.com/phoxal/studio#readme">Documentation</a>
+    <section class="intro wrap" aria-labelledby="headline">
+      <div class="hero">
+        <p class="status">V1 Alpha</p>
+        <h1 id="headline">Build better robots, before building them physically.</h1>
+        <p class="summary">Design, develop, simulate and test robots in one engineering environment. Find problems early and bring your application logic from simulation to physical hardware.</p>
+        <div class="actions">
+          <a class="button primary" href="download/">Download Studio</a>
+          <a class="button secondary" href="https://github.com/phoxal/studio#readme">Documentation</a>
+        </div>
       </div>
+      <figure class="hero-shot">
+        <a href="assets/screenshots/system-assembly.jpg" aria-label="View the full-size System Assembly screenshot">
+          <img src="assets/screenshots/system-assembly.jpg" width="1440" height="932" fetchpriority="high" alt="Studio System Assembly showing a wheeled robot with its chassis, computer and emergency stop, beside the Assembly Browser.">
+        </a>
+        <figcaption>System Assembly for <a href="https://github.com/phoxal/library/tree/v0.1.0/systems/robots/robot-v1">Phoxal Robot V1</a></figcaption>
+      </figure>
     </section>
-
-    <!-- Add the full-window native screenshot from the current public Studio release here. -->
 
     <section class="workflow section wrap" id="workflow" aria-labelledby="workflow-title">
       <h2 id="workflow-title">From design to a tested system</h2>
@@ -46,7 +53,7 @@
       </div>
       <div class="step">
         <h3>Reuse components and behaviors</h3>
-        <p>Bring reusable models, drivers and behaviors into a project so you can focus on the parts that make your robot unique.</p>
+        <p>The alpha includes reusable models, drivers and behaviors you can bring into your projects. <a href="https://github.com/phoxal/library/releases/tag/v0.1.0">Browse the Library snapshot</a>.</p>
       </div>
       <div class="step">
         <h3>Develop with typed interfaces</h3>
@@ -62,10 +69,49 @@
       </div>
     </section>
 
+    <section class="section wrap" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Inside Studio</h2>
+      <div class="gallery">
+        <figure>
+          <a href="assets/screenshots/component-design.jpg" aria-label="View the full-size Component Design screenshot">
+            <img src="assets/screenshots/component-design.jpg" width="1440" height="932" loading="lazy" alt="Component Design showing a mounting plate with a bore and fillet and its CAD Timeline.">
+          </a>
+          <figcaption>Component Design</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/screenshots/library.jpg" aria-label="View the full-size Library screenshot">
+            <img src="assets/screenshots/library.jpg" width="1440" height="932" loading="lazy" alt="The offline Library with the Robot V1 model, its capabilities and physical characteristics selected.">
+          </a>
+          <figcaption>Offline Library</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/screenshots/develop.jpg" aria-label="View the full-size Develop screenshot">
+            <img src="assets/screenshots/develop.jpg" width="1440" height="932" loading="lazy" alt="Develop Software graph with a selected connection from Depth-guided drive to Motion.">
+          </a>
+          <figcaption>Typed connections in Develop</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/screenshots/simulation.jpg" aria-label="View the full-size simulation screenshot">
+            <img src="assets/screenshots/simulation.jpg" width="1440" height="932" loading="lazy" alt="Controlled Rover running in an interactive simulation with its Scene and playback controls visible.">
+          </a>
+          <figcaption>Interactive simulation</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/screenshots/scenario-results.jpg" aria-label="View the full-size Scenario results screenshot">
+            <img src="assets/screenshots/scenario-results.jpg" width="1440" height="932" loading="lazy" alt="A Controlled Rover Scenario report showing the results of three recorded checks.">
+          </a>
+          <figcaption>Repeatable Scenario results</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="alpha section wrap" aria-labelledby="alpha-title">
       <h2 id="alpha-title">Explore the V1 Alpha</h2>
       <p>Phoxal Studio is open source and under active development. Features, interfaces and project formats may change before the stable 1.0 release.</p>
-      <a class="button primary" href="download/">See downloads</a>
+      <div class="actions">
+        <a class="button primary" href="download/">See downloads</a>
+        <a class="button secondary" href="https://github.com/phoxal/examples#readme">Browse example projects</a>
+      </div>
     </section>
   </main>
 
@@ -75,6 +121,7 @@
       <nav aria-label="Project links">
         <a href="https://phoxal.com/">Phoxal</a>
         <a href="https://github.com/phoxal/studio">GitHub</a>
+        <a href="https://github.com/phoxal/phoxal#readme">Rust SDK</a>
       </nav>
     </div>
   </footer>

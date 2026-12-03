@@ -9,9 +9,10 @@ The Inter license is included in `assets/inter-OFL.txt`.
 Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000`.
 Review the homepage and download page at desktop and mobile widths.
 
-Use full-window screenshots from the current public Studio version and Projects from [Phoxal Examples](https://github.com/phoxal/examples).
-Capture Component Design, System Assembly, Library, Develop, a running simulation and Scenario results.
-Use one screenshot in the first viewport below the homepage introduction and caption the remaining examples where they explain the workflow.
+The homepage shows six full-window captures from the `v1.0.0-alpha.1` Studio build.
+Robot V1 illustrates System Assembly, Library and Develop, while Controlled Rover illustrates interactive simulation and Scenario results.
+The STEP round-trip qualification plate illustrates Component Design and the CAD Timeline.
+Refresh the captures from tagged builds using the same workflows. [Robot V1](https://github.com/phoxal/library/tree/v0.1.0/systems/robots/robot-v1) · [Controlled Rover](https://github.com/phoxal/examples/tree/main/robotics/controlled-rover)
 
 ## Deployment
 
