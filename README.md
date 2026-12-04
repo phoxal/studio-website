@@ -1,27 +1,24 @@
 # Phoxal Studio website
 
-This repository hosts the Phoxal Studio product homepage and downloads at [studio.phoxal.com](https://studio.phoxal.com/).
-The pages use HTML, CSS, the Phoxal Kinetic wordmark and self-hosted Inter.
-The Inter license is included in `assets/inter-OFL.txt`.
+The static site at [studio.phoxal.com](https://studio.phoxal.com/) presents Phoxal Studio and its Apple silicon downloads.
+It uses HTML, CSS, and self-hosted Inter with its [font license](assets/inter-OFL.txt).
 
-## Preview
+## Preview locally
 
-Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000`.
-Review the homepage and download page at desktop and mobile widths.
+~~~sh
+python3 -m http.server 8000
+~~~
 
-The homepage shows six full-window captures from the `v1.0.0-alpha.1` Studio build.
-Robot V1 illustrates System Assembly, Library and Develop, while Controlled Rover illustrates interactive simulation and Scenario results.
-The STEP round-trip qualification plate illustrates Component Design and the CAD Timeline.
-Refresh the captures from tagged builds using the same workflows. [Robot V1](https://github.com/phoxal/library/tree/v0.1.0/systems/robots/robot-v1) · [Controlled Rover](https://github.com/phoxal/examples/tree/main/robotics/controlled-rover)
+Open [the homepage](http://localhost:8000/) and [the download page](http://localhost:8000/download/) from the repository root.
+Review the layouts at desktop and mobile widths.
+Replace screenshots with full-window captures from a tagged Studio build using the [Robot V1](https://github.com/phoxal/library/tree/v0.1.0/systems/robots/robot-v1) and [Controlled Rover](https://github.com/phoxal/examples/tree/main/robotics/controlled-rover) workflows as applicable.
 
-## Deployment
+## Publish and refresh downloads
 
-GitHub Pages publishes the static files using `.github/workflows/pages.yml`.
-The workflow also refreshes download metadata on a schedule and can be dispatched immediately after a Studio release.
-It selects the latest published eligible release by publication time, including V1 alpha releases, and only displays the Apple silicon archive when GitHub includes a SHA-256 digest.
-GitHub supplies the version, publication date, size, checksum and versioned download and release-note URLs.
-The placeholder `download/release.json` in git represents a local preview with no released build.
-The workflow writes the live value into the deployment artifact.
+[The Pages workflow](.github/workflows/pages.yml) publishes the static site and refreshes the download metadata on a schedule or by manual dispatch after a release.
+It selects the latest eligible published Studio release, including alpha releases, and exposes the archive when GitHub supplies its SHA-256 digest.
+The checked-in [release metadata](download/release.json) represents a local preview with no released build.
+The workflow writes the live value in the Pages artifact.
 
-Select **GitHub Actions** as the Pages source, configure `studio.phoxal.com` as the Pages custom domain and enable HTTPS once GitHub validates DNS.
+GitHub Pages uses GitHub Actions as its source and `studio.phoxal.com` as the HTTPS custom domain.
 Cloudflare maps `studio` to `phoxal.github.io`.
